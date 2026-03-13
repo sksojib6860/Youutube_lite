@@ -28,7 +28,7 @@ class YoutubeNavTile extends StatelessWidget {
                 style: TextStyle(
                   color: AppColors.textPrimary,
                   fontSize: 15,
-                  fontWeight: .w400,
+                  fontWeight: FontWeight.w400,
                 ),
               ),
             ),

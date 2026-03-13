@@ -43,7 +43,7 @@ class _HomeScreenState extends State<HomeScreen> {
               style: TextStyle(
                 color: AppColors.iconDefault,
                 fontSize: 18,
-                fontWeight: .FontWeight.bold,
+                fontWeight: FontWeight.bold,
               ),
             ),
           ],
@@ -130,7 +130,7 @@ class _HomeScreenState extends State<HomeScreen> {
         style: TextStyle(
           color: AppColors.textHint,
           fontSize: 12,
-          fontWeight: .w600,
+          fontWeight: FontWeight.w600,
         ),
       ),
     );
